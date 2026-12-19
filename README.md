@@ -38,3 +38,17 @@
 
 - 核心加载器与管理器版权归原作者 **horizon8964** 所有，遵循 [MIT License](LICENSE)。
 - 第三方组件许可见 `licenses/Lua.txt` 与 `licenses/MinHook.txt`。
+
+## 完整源码说明 / Source Code
+
+本仓库已包含上游 **AzurLua v0.2.19**（原作者 **horizon8964**，MIT License，同步自镜像 [CarolBcsi/AzurLua](https://github.com/CarolBcsi/AzurLua) `4098b9e`）的完整构建源码，方便审计、二次开发或自行编译：
+
+- `native/`：C++ 宿主核心（`AzurLuaHost`）与 Lua VM 桥接
+- `proxy/`：XInput 代理 DLL（`xinput_proxy.cpp`）及导出表转发构建脚本
+- `manager/`：C# Mod 管理器（`AzurLuaModManager`）与在线目录桥接
+- `runtime/`：Lua 运行时引导脚本（`bootstrap.lua`）
+- `launcher/`、`installer/`：启动器集成与原版安装脚本
+- `vendor/`：内置第三方依赖源码（Lua / MinHook）
+- `build.ps1` / `native-build.cmd`：本地 Visual C++ 构建脚本
+
+本仓库在原版 v0.2.19 基础上额外维护了根目录下的日服/多区双代理一键安装与卸载脚本（`install_jp.ps1`、`日服一键安装.bat`、`卸载注入文件.bat`、`使用说明_日服.txt`），解决日服/外服客户端加载 `xinput1_3.dll` 与 `xinput1_4.dll` 的兼容问题。

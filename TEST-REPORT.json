@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "version": "0.2.19",
+  "result": "PASS",
+  "tests": [
+    "clean native/proxy/runtime/manager build and complete build.ps1 C# UI/runtime regressions",
+    "third-party Mod UI schema, field types, validation, invariant/atomic configuration, actions and key capture",
+    "online updater version ordering, hash/ID/path/dependency rejection, settings/sidecar retention, enabled choices, backups and file rollback",
+    "update stop timeouts, disconnected/restarted game sessions, dependent stop/resume, legacy defaults and concurrent toggle protection",
+    "catalog UI background install and enabled module upgrade; launcher DOM update button and state preservation",
+    "450 trusted pointer clicks over five DPI scales and two zoom levels; original launch/menu and native toolbar isolation",
+    "manager default Insert, hidden tray startup, window reuse, close-to-tray, key conflicts, custom combinations, disable/reopen and topmost display",
+    "user confirmed actual elevated game foreground activation and custom manager hotkey after matching game permissions",
+    "exact NoFade 0.1.2 and PartsHide 0.8.4 release ZIPs validated, installed disabled and updated with settings/enable state/backup checks",
+    "final EXE installation and upgrade preservation, busy-game rejection, partial-copy rollback and temporary extraction cleanup",
+    "ZIP installer under Windows PowerShell 5.1 with preservation, busy/tampered rejection and rollback",
+    "hash uninstaller originals/modified/locked/forged/missing-receipt checks, self-removal and busy-game guard",
+    "final native launcher automatic install/retry, unknown-resource preservation and uninstall helper ordering",
+    "bridge load flag, module toggles, invalid commands and existing choice preservation"
+  ],
+  "skipped": [
+    "historical 0.2.5 migration fixture unavailable"
+  ],
+  "compatibility": "Windows x64; runtime tested on Chinese game client; native launcher adapter restricted to verified Chinese 1.0.2.2 resource SHA-256. International clients and future launcher builds unverified.",
+  "scope": "Loader/manager/native integration helpers plus metadata index only; no bundled mods, official archives, credentials or runtime logs."
+}
